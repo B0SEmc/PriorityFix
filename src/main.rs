@@ -1,3 +1,5 @@
+#![windows_subsystem = "windows"]
+
 use sysinfo::Uid;
 use sysinfo::{System, get_current_pid};
 use windows::Win32::Foundation::CloseHandle;
